@@ -10,9 +10,9 @@ To provide some context and examples of what type of XML keyboard layouts are av
 
 <img src="https://github.com/annakirkpatrick/OptiKey/blob/master/keyboards/screenshots/BigHackerKeyboard.png" />
 
-In order to enable this keyboard, we need to either choose the *Custom Keyboard* option as our startup keyboard and specify the path to the keyboard XML file *or* choose the list of *Dynamic Keyboards* as our startup keyboard and specify a directory where our custom XML keyboard files can be installed (literally copied). The configuration panel can be accessed by right clicking on the OptiKey keyboard and selecting the first option from the resulting popup menu. An example of where to locate these key startup keyboard settings in the panel is shown below: 
+In order to enable this keyboard, we need to either choose the *Custom Keyboard* option as our startup keyboard and specify the path to the keyboard XML file *or* choose the list of *Dynamic Keyboards* as our startup keyboard and specify a directory where our custom XML keyboard files can be installed (literally copied). The configuration panel (or *Management Console / Settings*) can be accessed by right clicking on the OptiKey keyboard and selecting the first option from the resulting popup menu. An example of where to locate these key startup keyboard settings in the console is shown below: 
 
-<img src="" />
+<img src="https://user-images.githubusercontent.com/22165688/42607595-be9dec96-8551-11e8-87e6-6ceefe2387f6.png" />
 
 We are now ready to write software and hack source code with OptiKey! Notice that Anna's keyboard makes use of tabulations of character frequencies in the [Sage](http://www.sagemath.org/) source code to find the optimal placements for the individual characters within the big keyboard. Notably, since it is easiest to hit the centermost keys first with eye tracking software, she has carefully and methodically assembled a keyboard layout which optimizes the user's experience by placing the most common keys at the easiest places to get to them. This is another slight improvement we have suggested over the more standard *QWERTY* keyboard layouts present in the hardcoded OptiKey keyboards. Next we will consider the key components of more general purpose XML keyboards like this one so that users can customize their own specialized and prefered keyboard layouts with the application. 
 
@@ -85,7 +85,7 @@ Much as in the *EyeMine* source this functionality was originally written to sup
 
 ## ChangeKeyboardKeys
 
-These keys are navigational entries used within the OptiKey layout to change between different dynamically loaded keyboards. It happens that users can navigate to the stock, hardcoded OptiKey keyboards such as *Alpha1* or *Currency1* after loading a dynamic keyboard at startup by specifying an appropriate *ActionKey* from the *FunctionKeys* enum in the OptiKey source linked in the last section. These *ChangeKeyboardKey*s are used to navigate directly to another XML keyboard in the directory setup in the configurations panel. If we have another XML keyboard file named *HackerKeyboardSymbols2.xml* in our keyboards directory, then the following key specification will allow us to load it on-the-fly from our first keyboard:
+These keys are navigational entries used within the OptiKey layout to change between different dynamically loaded keyboards. It happens that users can navigate to the stock, hardcoded OptiKey keyboards such as *Alpha1* or *Currency1* after loading a dynamic keyboard at startup by specifying an appropriate *ActionKey* from the *FunctionKeys* enum in the OptiKey source linked in the last section. These *ChangeKeyboardKey*s are used to navigate directly to another XML keyboard in the directory setup in the configurations console (*Settings*). If we have another XML keyboard file named *HackerKeyboardSymbols2.xml* in our keyboards directory, then the following key specification will allow us to load it on-the-fly from our first keyboard:
 ```
 <ChangeKeyboardKey> 
      <Row>0</Row>
