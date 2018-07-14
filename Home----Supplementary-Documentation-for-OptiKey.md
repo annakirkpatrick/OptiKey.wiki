@@ -1,5 +1,3 @@
-Welcome to the OptiKey wiki!
-
 # About Dynamic Keyboards
 
 In addition to the many built-in keyboard layouts, OptiKey supports the ability to define your own keyboards. These keyboards are defined in an XML source file and support most, but not all, of the functionality available in the built-in keyboards.
