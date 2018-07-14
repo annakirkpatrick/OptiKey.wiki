@@ -37,6 +37,8 @@ In this section we will explore the necessary components of the dynamic XML keyb
 ```
 <Keyboard>
    <Name>Big Hacker Keyboard</Name>
+   <HideFromKeyboardMenu>False</HideFromKeyboardMenu>
+   <ShowOutputPanel>False</ShowOutputPanel>
    <Height>32</Height>
    <SymbolMargin>10</SymbolMargin>
    <BorderThickness>1,1,1,1</BorderThickness>
@@ -49,6 +51,10 @@ In this section we will explore the necessary components of the dynamic XML keyb
    </Keys>
 </Keyboard>
 ```
+*HideFromKeyboardMenu* controls whether or not this keyboard will be listed in the dynamic keyboard selection menu.  You may wish to set this equal to *False* for smaller utility-type keyboards.  
+
+*ShowOutputPanel* determines whether or not the word completion suggestions and text output panel are shown at the top of the keyboard.  Setting this to *False* can be useful to free up screen space when these features are not needed.
+
 Note that the *Height* specifies the height of the keyboard as a function of your screen dimensions and resolution. Even when using an existing keyboard, you may need to adjust the *Height* value to find a size that works well for your screen. Similarly, if using a different screen resolution for any reason, *Height* may need to be manually adjusted.
 
 Next, we come to the key entries. Generally speaking there are three distinct types of keys which we can include in our custom keyboards: *TextKey*s, *ActionKey*s, and the navigation facing *ChangeKeyboardKey*s. We provide a few representative examples of each below.
