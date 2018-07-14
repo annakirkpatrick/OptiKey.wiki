@@ -115,3 +115,4 @@ These keys are navigational entries used within the OptiKey layout to change bet
      <DestinationKeyboard>HackerKeyboardSymbols2</DestinationKeyboard>
 </ChangeKeyboardKey>
 ```
+The *ReturnToThisKeyboard* determines the behavior of the back button (when the destination keyboard contains a back key). If set to *True*, space then pressing the back key on the destination keyboard will bring the user back to this keyboard. Otherwise, the current keyboard will be skipped, and the back button will return the user to the keyboard accessed before this one. The *False* option is useful when constructing multiple keyboards with large keys that are meant to function conceptually as a single keyboard. In this use case, arrows at the edges of the keyboard allow the user to "scroll" to the next block of keys.  This approach is used frequently in the [EyeMine](https://github.com/SpecialEffect/EyeMine) project.
