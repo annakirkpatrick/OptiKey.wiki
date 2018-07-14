@@ -1,11 +1,5 @@
 Welcome to the OptiKey wiki!
 
-# Purpose of this Wiki Page
-
-Recently [Anna Kirkpatrick](https://github.com/annakirkpatrick/OptiKey/) and [myself](https://github.com/maxieds) collaborated on modifying Custom and Dynamic keyboards for use with OptiKey at runtime. These customizable keyboards are specified in specially coded XML files and can be loaded dynamically (or on-the-fly) if your chosen start up keyboard is set to one of *Custom Keyboard* or *Dynamic Keyboard* list (see below for screenshots). It tureds out that for the most part the functionality to load custom keyboard files dynamically at runtime was mostly already present through the work of K. McNaught on her excellent [EyeMine software](https://github.com/SpecialEffect/EyeMine/tree/dynamicKeyboardsMinecraft/src/JuliusSweetland.OptiKey/Resources/Keyboards/EyeTracker), it was just undocumented and thus difficult for end users to make sense of with OptiKey. 
-
-Our motivations were slightly different than with the *EyeMine* software which used these custom keyboards to trigger events. Instead we noticed rather painfully how difficult it was to write computer programming language source code with the original hard-coded alphabetical and numeric keyboards in OptiKey (e.g., imagine how many key presses are necessary to type "**if(!flag) {**" using this scheme!). While Anna has contributed some additions to the OptiKey source code related to improving support for these XML keyboard layouts, our primary contribution has been in documenting these features and improvements to the functionality of OptiKey from this perspective.
-
 # About Dynamic Keyboards
 
 In addition to the many built-in keyboard layouts, OptiKey supports the ability to define your own keyboards. These keyboards are defined in an XML source file and support most, but not all, of the functionality available in the built-in keyboards.
@@ -20,13 +14,20 @@ To provide some context and examples of what type of XML keyboard layouts are av
 
 You can find the XML source for this keyboard either at the link above or in the DynamicKeyboards folder discussed in the previous section.  
 
-Before we can use this keyboard, we need to specify where OptiKey should look for dynamic keyboard files. Open the Management Console, and find the setting "Folder containing dynamic keyboards" in the Visuals tab. By default this is set to a location in your Windows profile. You can change this to a custom location if you like. In either case, make a note of the location and copy the `BigHackerKeyboard.xml`file into that folder.
-
 In order to enable this keyboard, we need to either choose the *Custom Keyboard* option as our startup keyboard and specify the path to the keyboard XML file *or* choose the list of *Dynamic Keyboards* as our startup keyboard and specify a directory where our custom XML keyboard files can be installed (literally copied). The configuration panel (or *Management Console / Settings*) can be accessed by right clicking on the OptiKey keyboard and selecting the first option from the resulting popup menu. An example of where to locate these key startup keyboard settings in the console is shown below: 
 
 <img src="https://user-images.githubusercontent.com/22165688/42607595-be9dec96-8551-11e8-87e6-6ceefe2387f6.png" />
 
-We are now ready to write software and hack source code with OptiKey! Notice that Anna's keyboard makes use of tabulations of character frequencies in the [Sage](http://www.sagemath.org/) source code to find the optimal placements for the individual characters within the big keyboard. Notably, since it is easiest to hit the centermost keys first with eye tracking software, she has carefully and methodically assembled a keyboard layout which optimizes the user's experience by placing the most common keys at the easiest places to get to them. This is another slight improvement we have suggested over the more standard *QWERTY* keyboard layouts present in the hardcoded OptiKey keyboards. Next we will consider the key components of more general purpose XML keyboards like this one so that users can customize their own specialized and prefered keyboard layouts with the application. 
+We are now ready to write software and hack source code with OptiKey! 
+
+## About BigHackerKeyboard and the purpose of this wiki page
+Recently [Anna Kirkpatrick](https://github.com/annakirkpatrick/OptiKey/) and [myself](https://github.com/maxieds) collaborated on modifying Custom and Dynamic keyboards for use with OptiKey at runtime. These customizable keyboards are specified in specially coded XML files and can be loaded dynamically (or on-the-fly) if your chosen start up keyboard is set to one of *Custom Keyboard* or *Dynamic Keyboard* list (see below for screenshots). It tureds out that for the most part the functionality to load custom keyboard files dynamically at runtime was mostly already present through the work of K. McNaught on her excellent [EyeMine software](https://github.com/SpecialEffect/EyeMine/tree/dynamicKeyboardsMinecraft/src/JuliusSweetland.OptiKey/Resources/Keyboards/EyeTracker), it was just undocumented and thus difficult for end users to make sense of with OptiKey. 
+
+Our motivations were slightly different than with the *EyeMine* software which used these custom keyboards to trigger events. Instead we noticed rather painfully how difficult it was to write computer programming language source code with the original hard-coded alphabetical and numeric keyboards in OptiKey (e.g., imagine how many key presses are necessary to type "**if(!flag) {**" using this scheme!). While Anna has contributed some additions to the OptiKey source code related to improving support for these XML keyboard layouts, our primary contribution has been in documenting these features and improvements to the functionality of OptiKey from this perspective.
+
+Anna's BigHackerKeyboard layout makes use of tabulations of character frequencies in the [Sage](http://www.sagemath.org/) source code to find the optimal placements for the individual characters within the big keyboard. Notably, since it is easiest to hit the centermost keys first with eye tracking software, she has carefully and methodically assembled a keyboard layout which optimizes the user's experience by placing the most common keys at the easiest places to get to them. This is another slight improvement we have suggested over the more standard *QWERTY* keyboard layouts present in the hardcoded OptiKey keyboards. 
+
+Next we will consider the key components of more general purpose XML keyboards like this one so that users can customize their own specialized and prefered keyboard layouts with the application. 
 
 # Custom Writing Smaller Demo Keyboards for Other Purposes
 
