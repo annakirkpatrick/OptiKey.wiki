@@ -146,7 +146,7 @@ To get to the [main keyboard menu](https://github.com/OptiKey/OptiKey/wiki/Numbe
 ```
 After pressing this key, a screen resembling the following keyboard will be displayed:
 
-<img src="file:https://github.com/annakirkpatrick/OptiKey/blob/master/src/JuliusSweetland.OptiKey/Resources/DynamicKeyboards/screenshots/MenuKeyboard.png" />
+<img src="https://github.com/annakirkpatrick/OptiKey/blob/master/src/JuliusSweetland.OptiKey/Resources/DynamicKeyboards/screenshots/MenuKeyboard.png" />
 
 ## ChangeKeyboardKeys
 
