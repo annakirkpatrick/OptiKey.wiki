@@ -106,6 +106,38 @@ Much as in the *EyeMine* source this functionality was originally written to sup
      <Col>0</Col>
 </ActionKey>
 ```
+To get to the built-in menu which provides a list of all *Dynamic* / *Custom Keyboard*s that can be loaded at runtime we use the *Action* titled *MenuKeyboard*:
+```
+<ActionKey>
+     <Action>MenuKeyboard</Action>
+     <Symbol>KeyboardIcon</Symbol>
+     <Row>8</Row>
+     <Col>0</Col>
+</ActionKey>
+<ActionKey>
+     <Action>DynamicKeyboard</Action>
+     <Symbol>KeyboardIcon</Symbol>
+     <Row>10</Row>
+     <Col>0</Col>
+</ActionKey>
+<ActionKey>
+     <Action>DynamicKeyboardNext</Action>
+     <Symbol>ArrowPointingToTopIcon</Symbol>
+     <Row>12</Row>
+     <Col>0</Col>
+</ActionKey>
+<ActionKey>
+     <Action>DynamicKeyboardPrev</Action>
+     <Symbol>ArrowPointingToBottonIcon</Symbol>
+     <Row>14</Row>
+     <Col>0</Col>
+</ActionKey>
+```
+When you press on this key, it brings up a keyboard menu resembling the following screenshot output of our installed OptiKey keyboard selections:
+
+<img src="https://github.com/annakirkpatrick/OptiKey/blob/master/src/JuliusSweetland.OptiKey/Resources/DynamicKeyboards/screenshots/DynamicKeyboardSelect.png" />
+
+**Note:** Currently once you exit the *Dynamic* / *Custom Keyboard*s selection in favor of one of the built-in OptiKey keyboards, i.e., navigating via a custom key with the one of the *Action*s *Alpha1Keyboard*, *Alpha2Keyboard*, *CommuniKateKeyboard*, *ConversationAlpha1Keyboard*, *ConversationAlpha2Keyboard*, *ConversationCommuniKateKeyboard*, *ConversationNumericAndSymbolsKeyboard*, *Currencies1Keyboard*, *Currencies2Keyboard*, *Diacritic1Keyboard*, *Diacritic2Keyboard*, *Diacritic3Keyboard*, *LanguageKeyboard*, *MouseKeyboard*, *NumericAndSymbols1Keyboard*, *NumericAndSymbols2Keyboard*, *NumericAndSymbols3Keyboard*, *PhysicalKeysKeyboard*, *SizeAndPositionKeyboard*, or *WebBrowsingKeyboard*, be cautious in that you may not be able to get back to the selection of *Dynamic* / *Custom Keyboard* layouts without a restart of OptiKey. The core OptiKey developers are aware of this problem and are working on a sane way to fix it for all users -- including those who do not use the custom XML keyboard layouts at all during runtime of the application.
 
 ## ChangeKeyboardKeys
 
