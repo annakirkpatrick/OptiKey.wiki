@@ -1,3 +1,14 @@
+# Table of Contents / Index of Topics
+* [About Dynamic Keyboards](#about-dynamic-keyboards)
+* [Setup With the Sample BigHackerKeyboard XML File](#setup-with-the-sample-bighackerkeyboard-xml-file) 
+  * [Enabling custom keyboards at runtime](#enabling-custom-keyboards-at-runtime)
+  * [About BigHackerKeyboard and the purpose of this wiki page](#about-bighackerkeyboard-and-the-purpose-of-this-wiki-page)
+* [Writing your own Custom Keyboards](#writing-your-own-custom-keyboards)
+  * [Skeleton of the XML Keyboard Files](#skeleton-of-the-xml-keyboard-files)
+  * [TextKeys](#textkeys)
+  * [ActionKeys](#actionkeys)
+  * [ChangeKeyboardKeys](#changekeyboardkeys)
+
 # About Dynamic Keyboards
 
 In addition to the many built-in keyboard layouts, OptiKey supports the ability to define your own keyboards. These keyboards are defined in an XML source file and support most, but not all, of the functionality available in the built-in keyboards.
@@ -11,6 +22,8 @@ To provide some context and examples of what type of XML keyboard layouts are av
 <img src="https://github.com/OptiKey/OptiKey/blob/master/src/JuliusSweetland.OptiKey/Resources/DynamicKeyboards/screenshots/BigHackerKeyboard.png" />
 
 You can find the XML source for this keyboard either at the link above or in the DynamicKeyboards folder discussed in the previous section.  
+
+## Enabling custom keyboards at runtime
 
 In order to enable this keyboard, we need to either choose the *Custom Keyboard* option as our startup keyboard and specify the path to the keyboard XML file *or* choose the list of *Dynamic Keyboards* as our startup keyboard and specify a directory where our custom XML keyboard files can be installed (literally copied). The configuration panel (or *Management Console / Settings*) can be accessed by right clicking on the OptiKey keyboard and selecting the first option from the resulting popup menu. An example of where to locate these key startup keyboard settings in the console is shown below: 
 
@@ -112,18 +125,6 @@ To get to the built-in menu which provides a list of all *Dynamic* / *Custom Key
      <Action>DynamicKeyboard</Action>
      <Symbol>KeyboardIcon</Symbol>
      <Row>10</Row>
-     <Col>0</Col>
-</ActionKey>
-<ActionKey>
-     <Action>DynamicKeyboardNext</Action>
-     <Symbol>ArrowPointingToTopIcon</Symbol>
-     <Row>12</Row>
-     <Col>0</Col>
-</ActionKey>
-<ActionKey>
-     <Action>DynamicKeyboardPrev</Action>
-     <Symbol>ArrowPointingToBottonIcon</Symbol>
-     <Row>14</Row>
      <Col>0</Col>
 </ActionKey>
 ```
