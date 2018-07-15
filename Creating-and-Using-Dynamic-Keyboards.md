@@ -119,7 +119,7 @@ Much as in the *EyeMine* source this functionality was originally written to sup
      <Col>0</Col>
 </ActionKey>
 ```
-To get to the built-in menu which provides a list of all *Dynamic* / *Custom Keyboard*s that can be loaded at runtime we use the *Action* titled *MenuKeyboard*:
+To get to the built-in menu which provides a list of all *Dynamic* / *Custom Keyboard*s that can be loaded at runtime we use the *Action* titled *DynamicKeyboard*:
 ```
 <ActionKey>
      <Action>DynamicKeyboard</Action>
