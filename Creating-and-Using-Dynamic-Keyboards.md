@@ -1,4 +1,5 @@
-# Table of Contents / Index of Topics
+# Table of Contents
+
 * [About Dynamic Keyboards](#about-dynamic-keyboards)
 * [Setup With the Sample BigHackerKeyboard XML File](#setup-with-the-sample-bighackerkeyboard-xml-file) 
   * [Enabling custom keyboards at runtime](#enabling-custom-keyboards-at-runtime)
